@@ -18,10 +18,14 @@ conversation = [
 trainer = ListTrainer(chatbot)
 
 trainer.train(conversation)
-
-while(true):
-    response = chatbot.get_response(input("Say Something. Leave Empty to Terminate the conversation"))
-    if(response==""):
+print("Chat Bot Starting")
+x = True
+while(x==True):
+    if(x==False):
         break
     else:
-        print(response)
+        response = chatbot.get_response(input("Say Something. Leave Empty to Terminate the conversation"))
+        if(input==""):
+            x==False
+        else:    
+            print(response)
